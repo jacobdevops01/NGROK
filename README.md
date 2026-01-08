@@ -1,4 +1,4 @@
-# NGROK
+# How to install NGROK
 🚀 Установка и запуск ngrok (Linux / Ubuntu)
 📦 Установка ngrok через APT
 ```bash
